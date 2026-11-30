@@ -1,0 +1,32 @@
+{
+  "slug": "order-to-cash",
+  "order": 5,
+  "featured": false,
+  "category": "Process & Supply Chain",
+  "title": "Order-to-Cash Gap Analysis & ERP Improvement",
+  "short": "Order-to-Cash Gap Analysis",
+  "card": "Mapped a 7-step manual order-to-cash process and showed how an ERP closes 5 gaps.",
+  "tools": [
+    "Process mapping",
+    "Gap analysis",
+    "ERP"
+  ],
+  "thumb": "cover-o2c.svg",
+  "problem": "A former employer that sold biometric devices to businesses ran order-to-cash on phone calls, spreadsheets and manual invoices. That caused errors, delays and poor visibility into stock and payments.",
+  "objective": "Map the current process, identify the gaps, and show how an ERP would fix them.",
+  "data": "The as-is process, drawn from my own experience. No company data or documents are used, and the company isn't named.",
+  "approach": "Documented the 7 steps from order to payment reconciliation, grouped the problems into 5 gaps, and matched each gap to an ERP capability.",
+  "findings": [
+    "Five gaps: manual data entry errors, no real-time inventory view, delays between departments, invoicing and payments not linked to finance, and no end-to-end order tracking."
+  ],
+  "recommendation": "A central ERP with automated order entry, real-time inventory, integrated invoicing and dashboard reporting.",
+  "artifacts": [
+    {
+      "html": "o2c_flow"
+    },
+    {
+      "html": "o2c_table"
+    }
+  ],
+  "disclaimer": "Academic analysis based on past work experience. No confidential information is included."
+}

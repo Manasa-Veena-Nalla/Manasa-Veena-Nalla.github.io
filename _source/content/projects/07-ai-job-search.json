@@ -1,0 +1,30 @@
+{
+  "slug": "ai-job-search",
+  "order": 7,
+  "featured": false,
+  "category": "AI & Automation",
+  "title": "AI-Assisted Job Search Workflow",
+  "short": "AI-Assisted Job Search Workflow",
+  "card": "A repeatable, prompt-driven workflow that finds openings, scores my fit and decides when to tailor my resume.",
+  "tools": [
+    "Claude",
+    "Prompt design",
+    "Spreadsheet database"
+  ],
+  "thumb": "cover-ai.svg",
+  "problem": "Searching across 820+ US companies, and judging which openings fit, took hours every day.",
+  "objective": "Build a process that does most of the searching and screening, and leaves the final decisions to me.",
+  "data": "A master database of 820+ companies actively hiring across the US, which I also built using Claude. For each company it records the name, location, industry, category, roles available, official careers site and sponsorship history.",
+  "approach": "First, I used Claude to research and build the master database. Then, each day, I choose a few companies from it. One standard prompt has Claude find recent relevant openings and report how well each fits. A second prompt analyzes the full job description and recommends whether to apply, and whether to use my existing resume or a tailored one.",
+  "findings": [
+    "Most of the search and screening runs through standard prompts, so my time goes to the applications most worth making.",
+    "It isn't end-to-end automation: I choose the companies and make the final call."
+  ],
+  "recommendation": "The same pattern (a structured database, standard prompts, a human decision at the end) works for any repeated research task.",
+  "artifacts": [
+    {
+      "html": "ai_flow"
+    }
+  ],
+  "disclaimer": "Personal project."
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "product-portfolio",
+  "order": 2,
+  "featured": false,
+  "category": "Dashboards & BI",
+  "title": "Product Portfolio & Market Share Analysis",
+  "short": "Product Portfolio & Market Share",
+  "card": "Two Power BI dashboards and a write-up on revenue, profit and market share across a product portfolio.",
+  "tools": [
+    "Power BI",
+    "Power Query",
+    "DAX",
+    "Excel"
+  ],
+  "thumb": "d-portfolio-1.jpg",
+  "problem": "A company needed one view of how its product portfolio performs against the market, for two audiences: a general marketing manager and product managers.",
+  "objective": "Build a high-level dashboard and a detailed dashboard, plus a written analysis with recommendations by product.",
+  "data": "Annual revenue and profit per product, plus total competitor market revenue, for 2016–2025.",
+  "approach": "Combined the product files in Power Query and built measures for revenue, profit, profit margin and market share. The General Manager page shows portfolio totals and mix; the Product Manager page shows year-by-year detail.",
+  "findings": [
+    "$8.69M total revenue and $1.60M profit in the model, an 18% profit margin and 11% overall market share.",
+    "Product 1 leads with 33% of portfolio revenue and the largest market share (about 29%). Product 3 follows at 29% of revenue.",
+    "Product 4 is the weak spot: 14% of revenue and about 3% market share.",
+    "Profit margin improved from 15% in 2016 to 23% in 2025, while annual revenue grew 26% ($819K to $1.03M).",
+    "Limitation I caught on review: 2019 and Product 2 had not loaded into the model, so the 2019 dip reflects missing data, not a drop in sales. The findings above cover Products 1, 3, 4 and 5."
+  ],
+  "recommendation": "Invest to defend Product 1, promote Product 3 to widen its reach, sharpen Product 5's branding and pricing, and either reposition Product 4 or cut its costs.",
+  "artifacts": [
+    {
+      "img": "d-portfolio-1.jpg",
+      "caption": "General Manager dashboard: portfolio overview"
+    },
+    {
+      "img": "d-portfolio-2.jpg",
+      "caption": "Product Manager dashboard: year-by-year detail"
+    },
+    {
+      "img": "d-portfolio-3.jpg",
+      "caption": "Write-up with recommendations by product"
+    }
+  ],
+  "pdf": "product-portfolio-dashboards.pdf",
+  "disclaimer": "Academic exam project. Products are hypothetical."
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "employee-data-privacy",
+  "order": 8,
+  "featured": false,
+  "category": "Data Governance & Research",
+  "type": "Academic group project",
+  "title": "Data Privacy for Employees in Private Corporations",
+  "short": "Employee Data Privacy Research",
+  "card": "A group literature review on how workplace surveillance and gaps in US law put employee data at risk, and what good data governance looks like.",
+  "tools": [
+    "Literature review",
+    "Data governance",
+    "GDPR comparison",
+    "Presentation"
+  ],
+  "thumb": "g-qa.jpg",
+  "problem": "Employers now track employees through biometric devices, keystroke logging and AI productivity tools. US law hasn't kept up, which creates legal, ethical and trust risks for companies and their people.",
+  "objective": "Review the research on employee data privacy in private companies and identify what responsible data governance should include.",
+  "data": "15 academic and legal sources published between 1982 and 2022, including comparisons of US law with the EU's GDPR.",
+  "approach": "As a team of four, we reviewed and synthesized the literature into a paper and presented it to the class. My section, \"Human to Dataset,\" examined how algorithms increasingly define an employee's value, whether consent at work is a real choice, and where efficiency should give way to ethical limits.",
+  "findings": [
+    "US protection for employee data is a patchwork of industry-specific rules, while the EU's GDPR requires consent, a stated purpose and data minimization.",
+    "Constant monitoring erodes trust and morale, and can lead to self-censorship, turnover and passive resistance.",
+    "Consent at work is often not a real choice, because employees sign broad monitoring terms to keep their jobs.",
+    "Employee data is increasingly shared or sold through data brokers with little accountability."
+  ],
+  "recommendation": "Build privacy into data systems from the start (privacy by design): collect only what's needed, get informed consent, give employees access to their own data and an opt-out from non-essential tracking, and log who accesses it.",
+  "artifacts": [
+    {
+      "html": "privacy_principles"
+    },
+    {
+      "img": "g-qa.jpg",
+      "caption": "Presenting our findings and leading the class Q&A"
+    }
+  ],
+  "disclaimer": "Academic group project (team of four) for a course on social and ethical issues in analytics, Webster University, July 2025.",
+  "links": [
+    [
+      "Read the paper (PDF)",
+      "employee-data-privacy-paper.pdf"
+    ],
+    [
+      "View the slides (PDF)",
+      "employee-data-privacy-slides.pdf"
+    ]
+  ]
+}

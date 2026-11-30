@@ -1,0 +1,32 @@
+{
+  "slug": "supplier-selection",
+  "order": 6,
+  "featured": false,
+  "category": "Process & Supply Chain",
+  "title": "Supplier Selection & Procurement Decision Model",
+  "short": "Supplier Selection Decision Model",
+  "card": "A weighted scoring model for choosing a bulk fabric supplier across 6 criteria.",
+  "tools": [
+    "Excel",
+    "Weighted decision matrix",
+    "Procurement"
+  ],
+  "thumb": "cover-supplier.svg",
+  "problem": "An apparel business buying fabric in bulk had to choose between a cheaper, faster supplier and a higher-quality, more reliable one.",
+  "objective": "Make the decision objective with a weighted evaluation matrix.",
+  "data": "Two suppliers rated 1–5 on cost, quality, reliability, lead time, compliance and sustainability, using hypothetical ratings.",
+  "approach": "Weighted cost and quality at 25% each, reliability at 20%, and lead time, compliance and sustainability at 10% each, then compared the weighted totals.",
+  "findings": [
+    "Supplier A scored 4.25 and Supplier B 3.95. B wins on cost and lead time, but A's quality, reliability and compliance outweigh that."
+  ],
+  "recommendation": "Choose Supplier A. Its slightly higher price buys fewer defects, steadier supply and lower regulatory risk.",
+  "artifacts": [
+    {
+      "html": "supplier_table"
+    },
+    {
+      "html": "supplier_chart"
+    }
+  ],
+  "disclaimer": "Academic project with hypothetical ratings, based on a real-world apparel scenario."
+}

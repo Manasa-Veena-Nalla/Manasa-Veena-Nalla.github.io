@@ -1,0 +1,33 @@
+{
+  "slug": "cineverse",
+  "order": 4,
+  "featured": true,
+  "category": "Dashboards & BI",
+  "title": "CineVerse Studios: Film Portfolio & Financial Performance",
+  "short": "CineVerse Studios Film Performance",
+  "card": "An executive dashboard on about 1,000 films, ranking genres and age ratings by return on budget.",
+  "tools": [
+    "Power BI",
+    "DAX",
+    "Data modeling"
+  ],
+  "thumb": "d-cineverse-1.jpg",
+  "problem": "A film studio's executives wanted to know which genres and audience ratings earn the most for each dollar spent.",
+  "objective": "Build an executive dashboard for revenue, budget, profit and ROI, filterable by genre.",
+  "data": "About 1,000 films released 1921–2016, with budget, box office, genre and UK age certificate.",
+  "approach": "Modeled the films, genre and certificate tables, built revenue-per-budget and ROI measures, and added KPI cards, ranked bar charts and a genre slicer.",
+  "findings": [
+    "$231.5B box office on $49.8B of budgets: $181.6B profit and a 364.56% ROI.",
+    "Among genres with meaningful volume, musicals return 9.7x their budget (21 films), romance 11.7x (16 films) and comedy 6.5x (113 films). Documentaries show 28x, but on only 2 films, which is too few to rely on.",
+    "12A films earn the most box office ($80.7B), but U-rated films return the most per dollar (6.5x across 118 films)."
+  ],
+  "recommendation": "Balance the slate: keep 12A films for scale, and grow lower-budget musicals, romance and family (U-rated) films for return.",
+  "artifacts": [
+    {
+      "img": "d-cineverse-1.jpg",
+      "caption": "Business performance dashboard for executives"
+    }
+  ],
+  "pdf": "cineverse-dashboard.pdf",
+  "disclaimer": "Academic project using a course-provided dataset."
+}

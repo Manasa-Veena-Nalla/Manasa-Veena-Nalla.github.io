@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supplier Selection Decision Model | Manasa Veena Nalla</title>
+<meta name="description" content="A weighted scoring model for choosing a bulk fabric supplier across 6 criteria.">
+<meta property="og:title" content="Supplier Selection Decision Model | Manasa Veena Nalla">
+<meta property="og:description" content="A weighted scoring model for choosing a bulk fabric supplier across 6 criteria.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://manasa-veena-nalla.github.io/projects/supplier-selection.html">
+<meta property="og:image" content="https://manasa-veena-nalla.github.io/assets/img/headshot.jpg">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="../index.html"><span class="mark">MN</span>Manasa Veena Nalla</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <ul><li><a class="link" href="../index.html">Home</a></li><li><a class="link" href="../about.html">About</a></li><li><a class="link" href="../experience.html">Experience</a></li><li><a class="link active" href="../projects.html">Projects</a></li><li><a class="link" href="../leadership.html">Leadership</a></li><li><a class="link" href="../contact.html">Contact</a></li></ul>
+  </nav>
+</header>
+<main>
+<section class="p-head"><div class="wrap">
+  <a class="back" href="../projects.html">&larr; All projects</a>
+  <span class="tag" style="display:block;width:max-content">Process &amp; Supply Chain</span>
+  <h1 style="font-size:clamp(1.9rem,4vw,2.8rem)">Supplier Selection &amp; Procurement Decision Model</h1>
+  <p class="lead">A weighted scoring model for choosing a bulk fabric supplier across 6 criteria.</p>
+</div></section>
+<section style="padding-bottom:72px"><div class="wrap p-grid">
+  <article>
+    <div class="p-section reveal"><h2>Problem</h2><p>An apparel business buying fabric in bulk had to choose between a cheaper, faster supplier and a higher-quality, more reliable one.</p></div>
+    <div class="p-section reveal"><h2>Objective</h2><p>Make the decision objective with a weighted evaluation matrix.</p></div>
+    <div class="p-section reveal"><h2>Data</h2><p>Two suppliers rated 1–5 on cost, quality, reliability, lead time, compliance and sustainability, using hypothetical ratings.</p></div>
+    <div class="p-section reveal"><h2>Approach</h2><p>Weighted cost and quality at 25% each, reliability at 20%, and lead time, compliance and sustainability at 10% each, then compared the weighted totals.</p></div>
+    <div class="p-section reveal"><h2>Key findings</h2><ul class="findings"><li>Supplier A scored 4.25 and Supplier B 3.95. B wins on cost and lead time, but A&#x27;s quality, reliability and compliance outweigh that.</li></ul></div>
+    <div class="p-section reveal"><h2>Recommendation</h2><p>Choose Supplier A. Its slightly higher price buys fewer defects, steadier supply and lower regulatory risk.</p></div>
+    <div class="p-section reveal"><h2>Artifacts</h2><figure><div class="table-wrap"><table class="clean"><tr><th>Criterion</th><th>Weight</th><th>A rating</th><th>A weighted</th><th>B rating</th><th>B weighted</th></tr><tr><td>Cost</td><td>25%</td><td>4</td><td>1.00</td><td>5</td><td>1.25</td></tr><tr><td>Quality</td><td>25%</td><td>5</td><td>1.25</td><td>4</td><td>1.00</td></tr><tr><td>Reliability</td><td>20%</td><td>4</td><td>0.80</td><td>3</td><td>0.60</td></tr><tr><td>Lead time</td><td>10%</td><td>3</td><td>0.30</td><td>4</td><td>0.40</td></tr><tr><td>Compliance</td><td>10%</td><td>5</td><td>0.50</td><td>4</td><td>0.40</td></tr><tr><td>Sustainability</td><td>10%</td><td>4</td><td>0.40</td><td>3</td><td>0.30</td></tr><tr><td><b>Total</b></td><td>100%</td><td></td><td><b>4.25</b></td><td></td><td><b>3.95</b></td></tr></table></div><figcaption>Weighted evaluation matrix (ratings 1&ndash;5, hypothetical).</figcaption></figure><figure><div class="chart-box"><div class="legend"><span style="--c:#5B2A86">Supplier A</span><span style="--c:#B794D6">Supplier B</span></div>
+<svg viewBox="0 0 640 335" role="img" aria-label="Weighted score by criterion for Supplier A and Supplier B"><title>Weighted score by criterion</title><text x="120" y="40" font-size="13" fill="#374151" text-anchor="end">Cost</text><rect x="132" y="24" width="360" height="16" rx="4" fill="#5B2A86"/><text x="498" y="37" font-size="11" fill="#111827">1.00</text><rect x="132" y="44" width="450" height="16" rx="4" fill="#B794D6"/><text x="588" y="57" font-size="11" fill="#111827">1.25</text><text x="120" y="92" font-size="13" fill="#374151" text-anchor="end">Quality</text><rect x="132" y="76" width="450" height="16" rx="4" fill="#5B2A86"/><text x="588" y="89" font-size="11" fill="#111827">1.25</text><rect x="132" y="96" width="360" height="16" rx="4" fill="#B794D6"/><text x="498" y="109" font-size="11" fill="#111827">1.00</text><text x="120" y="144" font-size="13" fill="#374151" text-anchor="end">Reliability</text><rect x="132" y="128" width="288" height="16" rx="4" fill="#5B2A86"/><text x="426" y="141" font-size="11" fill="#111827">0.80</text><rect x="132" y="148" width="216" height="16" rx="4" fill="#B794D6"/><text x="354" y="161" font-size="11" fill="#111827">0.60</text><text x="120" y="196" font-size="13" fill="#374151" text-anchor="end">Lead time</text><rect x="132" y="180" width="108" height="16" rx="4" fill="#5B2A86"/><text x="246" y="193" font-size="11" fill="#111827">0.30</text><rect x="132" y="200" width="144" height="16" rx="4" fill="#B794D6"/><text x="282" y="213" font-size="11" fill="#111827">0.40</text><text x="120" y="248" font-size="13" fill="#374151" text-anchor="end">Compliance</text><rect x="132" y="232" width="180" height="16" rx="4" fill="#5B2A86"/><text x="318" y="245" font-size="11" fill="#111827">0.50</text><rect x="132" y="252" width="144" height="16" rx="4" fill="#B794D6"/><text x="282" y="265" font-size="11" fill="#111827">0.40</text><text x="120" y="300" font-size="13" fill="#374151" text-anchor="end">Sustainability</text><rect x="132" y="284" width="144" height="16" rx="4" fill="#5B2A86"/><text x="282" y="297" font-size="11" fill="#111827">0.40</text><rect x="132" y="304" width="108" height="16" rx="4" fill="#B794D6"/><text x="246" y="317" font-size="11" fill="#111827">0.30</text></svg></div>
+<figcaption>Weighted score by criterion. B leads on cost and lead time; A leads everywhere else.</figcaption></figure></div>
+    <p class="disclaimer">Academic project with hypothetical ratings, based on a real-world apparel scenario.</p>
+    <div class="p-nav"><a href="order-to-cash.html">&larr; Order-to-Cash Gap Analysis</a><a href="ai-job-search.html">AI-Assisted Job Search Workflow &rarr;</a></div>
+  </article>
+  <aside class="p-aside">
+    <div class="block"><h4>Category</h4>Process &amp; Supply Chain</div>
+    <div class="block"><h4>Tools</h4><div class="chips"><span class="chip">Excel</span><span class="chip">Weighted decision matrix</span><span class="chip">Procurement</span></div></div>
+    <div class="block"><h4>Type</h4>Academic project</div>
+  </aside>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; 2026 Manasa Veena Nalla</span>
+    <span class="links"><a href="mailto:manasaveenanalla25@gmail.com">Email</a><a href="https://www.linkedin.com/in/manasaveenanalla" target="_blank" rel="noopener">LinkedIn</a></span>
+  </div>
+</footer>
+<script src="../assets/js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+{
+  "slug": "ro-eyewear",
+  "order": 1,
+  "featured": true,
+  "category": "Dashboards & BI",
+  "title": "RO Eyewear: Customer Journey & Conversion Analytics",
+  "short": "RO Eyewear Customer Journey",
+  "card": "Mapped 6K touchpoints across 1K customer journeys to see which channels turn visitors into buyers.",
+  "tools": [
+    "Power BI",
+    "DAX",
+    "Sankey visual",
+    "Data modeling"
+  ],
+  "thumb": "d-ro-eyewear-1.jpg",
+  "problem": "RO Eyewear, a new online retailer of prescription eyewear, wanted to know how effective its online promotion is and how well it's turning new prospects into customers.",
+  "objective": "Build a customer insights dashboard covering overall metrics, touchpoint flow, and paid, earned and owned media.",
+  "data": "3 linked datasets (customer database, customer journeys, US regions) covering about 1,000 customers, 1,000 journeys and 6,000 touchpoints, with buying behavior, age, gender and state.",
+  "approach": "Modeled the tables in Power BI and built KPI cards, a Sankey chart from platform to behavior, and paid/earned/owned comparisons. Slicers for region, age, gender and buying behavior let marketing filter every view.",
+  "findings": [
+    "662 of about 1,000 customers purchased, a 66% conversion rate.",
+    "Owned media (website, email) drove about 4,300 of the 6,000 touchpoints and every recorded purchase. Paid media drove about 1,000 touchpoints and earned media about 200, with no purchases attributed to either.",
+    "The Sankey shows Google Search, the product page and the checkout page as the main paths into purchase."
+  ],
+  "recommendation": "Keep investing in owned channels, which convert. Before cutting paid media, check whether its purchases are being attributed correctly.",
+  "artifacts": [
+    {
+      "img": "d-ro-eyewear-1.jpg",
+      "caption": "Customer insights and journey analysis dashboard"
+    }
+  ],
+  "pdf": "ro-eyewear-dashboard.pdf",
+  "disclaimer": "Academic project. RO Eyewear is a fictional company, and the dataset was provided by the course."
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-Assisted Job Search Workflow | Manasa Veena Nalla</title>
+<meta name="description" content="A repeatable, prompt-driven workflow that finds openings, scores my fit and decides when to tailor my resume.">
+<meta property="og:title" content="AI-Assisted Job Search Workflow | Manasa Veena Nalla">
+<meta property="og:description" content="A repeatable, prompt-driven workflow that finds openings, scores my fit and decides when to tailor my resume.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://manasa-veena-nalla.github.io/projects/ai-job-search.html">
+<meta property="og:image" content="https://manasa-veena-nalla.github.io/assets/img/headshot.jpg">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="../index.html"><span class="mark">MN</span>Manasa Veena Nalla</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <ul><li><a class="link" href="../index.html">Home</a></li><li><a class="link" href="../about.html">About</a></li><li><a class="link" href="../experience.html">Experience</a></li><li><a class="link active" href="../projects.html">Projects</a></li><li><a class="link" href="../leadership.html">Leadership</a></li><li><a class="link" href="../contact.html">Contact</a></li></ul>
+  </nav>
+</header>
+<main>
+<section class="p-head"><div class="wrap">
+  <a class="back" href="../projects.html">&larr; All projects</a>
+  <span class="tag" style="display:block;width:max-content">AI &amp; Automation</span>
+  <h1 style="font-size:clamp(1.9rem,4vw,2.8rem)">AI-Assisted Job Search Workflow</h1>
+  <p class="lead">A repeatable, prompt-driven workflow that finds openings, scores my fit and decides when to tailor my resume.</p>
+</div></section>
+<section style="padding-bottom:72px"><div class="wrap p-grid">
+  <article>
+    <div class="p-section reveal"><h2>Problem</h2><p>Searching across 820+ US companies, and judging which openings fit, took hours every day.</p></div>
+    <div class="p-section reveal"><h2>Objective</h2><p>Build a process that does most of the searching and screening, and leaves the final decisions to me.</p></div>
+    <div class="p-section reveal"><h2>Data</h2><p>A master database of 820+ companies actively hiring across the US, which I also built using Claude. For each company it records the name, location, industry, category, roles available, official careers site and sponsorship history.</p></div>
+    <div class="p-section reveal"><h2>Approach</h2><p>First, I used Claude to research and build the master database. Then, each day, I choose a few companies from it. One standard prompt has Claude find recent relevant openings and report how well each fits. A second prompt analyzes the full job description and recommends whether to apply, and whether to use my existing resume or a tailored one.</p></div>
+    <div class="p-section reveal"><h2>Key findings</h2><ul class="findings"><li>Most of the search and screening runs through standard prompts, so my time goes to the applications most worth making.</li><li>It isn&#x27;t end-to-end automation: I choose the companies and make the final call.</li></ul></div>
+    <div class="p-section reveal"><h2>Recommendation</h2><p>The same pattern (a structured database, standard prompts, a human decision at the end) works for any repeated research task.</p></div>
+    <div class="p-section reveal"><h2>Artifacts</h2><figure><div class="steps"><div class="step"><span class="num">1</span><div class="st"><b>Build the database</b>Claude researches 820+ hiring companies: industry, roles, careers site, sponsorship history</div><span class="who me">Me + Claude</span></div><div class="step"><span class="num">2</span><div class="st"><b>Daily pick</b>I choose a few companies to focus on</div><span class="who me">Me</span></div><div class="step"><span class="num">3</span><div class="st"><b>Find and score</b>Prompt 1: Claude finds recent openings and rates fit</div><span class="who">Claude</span></div><div class="step"><span class="num">4</span><div class="st"><b>Analyze the JD</b>Prompt 2: apply or skip, and same or tailored resume</div><span class="who">Claude</span></div><div class="step"><span class="num">5</span><div class="st"><b>Decide and apply</b>I make the final call</div><span class="who me">Me</span></div></div><figcaption>The workflow from database to decision, and who does each step.</figcaption></figure></div>
+    <p class="disclaimer">Personal project.</p>
+    <div class="p-nav"><a href="supplier-selection.html">&larr; Supplier Selection Decision Model</a><a href="employee-data-privacy.html">Employee Data Privacy Research &rarr;</a></div>
+  </article>
+  <aside class="p-aside">
+    <div class="block"><h4>Category</h4>AI &amp; Automation</div>
+    <div class="block"><h4>Tools</h4><div class="chips"><span class="chip">Claude</span><span class="chip">Prompt design</span><span class="chip">Spreadsheet database</span></div></div>
+    <div class="block"><h4>Type</h4>Personal project</div>
+  </aside>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; 2026 Manasa Veena Nalla</span>
+    <span class="links"><a href="mailto:manasaveenanalla25@gmail.com">Email</a><a href="https://www.linkedin.com/in/manasaveenanalla" target="_blank" rel="noopener">LinkedIn</a></span>
+  </div>
+</footer>
+<script src="../assets/js/main.js"></script>
+
+</body>
+</html>

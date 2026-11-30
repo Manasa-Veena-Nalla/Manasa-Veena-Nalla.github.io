@@ -1,0 +1,37 @@
+{
+  "slug": "pfizer-moderna",
+  "order": 3,
+  "featured": true,
+  "category": "Financial Analysis",
+  "title": "Pfizer vs Moderna: Financial & Ratio Analysis",
+  "short": "Pfizer vs Moderna Financial Analysis",
+  "card": "Ratio and DuPont analysis showing how Pfizer's net margin climbed from 3.6% to 12.6% in FY2024.",
+  "tools": [
+    "Excel",
+    "Financial statements",
+    "Ratio analysis",
+    "DuPont analysis"
+  ],
+  "thumb": "cover-pfizer.svg",
+  "problem": "COVID-driven revenue peaked in 2022 ($101B) and fell 41% in 2023. Was Pfizer recovering, and how did it compare with a competitor?",
+  "objective": "Assess Pfizer's liquidity, efficiency, leverage, profitability and valuation against Moderna for FY2023–2024.",
+  "data": "Public income statements and balance sheets for both companies (in millions of USD), plus five years of sales and net income (2020–2024).",
+  "approach": "Rebuilt standardized statements in Excel, then calculated liquidity, asset management, debt and profitability ratios, a modified DuPont breakdown and market value ratios.",
+  "findings": [
+    "Net income rose 273% in FY2024 ($2.1B to $8.0B) on 6.8% sales growth, as cost of sales fell by $7.1B.",
+    "Net margin rose from 3.6% to 12.6%, ROA from 1.0% to 3.7%, and ROE to 8.8%.",
+    "Liquidity improved (current ratio 0.91 to 1.17) but stayed far below Moderna's 3.67.",
+    "Debt is about 59% of Pfizer's assets, against 23% for Moderna.",
+    "Moderna lost money in both years, with net margins of −69% and −113%."
+  ],
+  "recommendation": "Pfizer should hold more cash for liquidity, reduce leverage step by step, keep investing in oncology R&D, and turn inventory faster.",
+  "artifacts": [
+    {
+      "html": "pfizer_chart"
+    },
+    {
+      "html": "pfizer_table"
+    }
+  ],
+  "disclaimer": "Academic project using public financial data."
+}
