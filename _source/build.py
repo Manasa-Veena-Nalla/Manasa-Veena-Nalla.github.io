@@ -10,7 +10,7 @@ import json, glob, os, shutil, html
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "docs")
 SITE_URL = "https://manasa-veena-nalla.github.io"
-GOATCOUNTER_CODE = ""  # e.g. "manasa" -> https://manasa.goatcounter.com
+GOATCOUNTER_CODE = "manasaveena"  # e.g. "manasa" -> https://manasa.goatcounter.com
 
 NAME = "Manasa Veena Nalla"
 TITLE = "Business & Data Analyst | Supply Chain & ERP"
