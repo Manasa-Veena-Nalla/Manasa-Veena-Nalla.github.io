@@ -165,7 +165,7 @@ def build_about():
     <p class="indent">At VMax e-Solutions, I worked as a Business Analyst on a Waste Management ERP rolled out to 140+ urban local bodies. I gathered requirements, led UAT, and presented project updates to executives and clients. That work led me to an MS in Business Analytics at Webster University in St. Louis. Today I build the dashboards and analysis I used to wish I had.</p>
     <h2 style="font-size:1.4rem;margin-top:36px">Education</h2>
     <div class="edu"><div class="edu-item"><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><div class="edu-main"><b>MS, Business Analytics</b><span>Webster University, St. Louis, MO</span><small>Jan 2025 &ndash; May 2026</small></div><span class="gpa">GPA 3.67</span></div><div class="edu-item"><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><div class="edu-main"><b>Bachelor of Business Administration</b><span>Government City College (Osmania University), Hyderabad, India</span><small>Aug 2020 &ndash; May 2023</small></div><span class="gpa">GPA 3.56</span></div></div>
-    <div class="award"><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg></span><div><small>Recognition</small><b>SAP Product Portfolio Recognition Award</b><span>SAP University Alliances</span></div></div>
+    <div class="award"><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg></span><div><small>Recognition</small><b>SAP Student Recognition Award</b><span>SAP University Alliances</span></div></div>
   </div>
   <div class="about-photo reveal"><img src="assets/img/about.jpg" alt="{NAME} on the Webster University campus" loading="lazy"></div>
 </div></section>
@@ -344,7 +344,7 @@ LEADERSHIP = [
   "Created space for open discussion and participation",
   "Ran awareness campaigns in colleges"]),
  ("Jan 2022 &ndash; May 2023", "Lead Student Coordinator", "Lexis English Club, Government City College, Hyderabad", [
-  "Helped build the club from scratch with the English Department, from its name and logo to the launch campaign",
+  "Helped build the club from scratch with the English Department",
   "Organized multiple events to help students improve their English language and literature skills",
   "Represented the English Department at a national-level intercollegiate competition, leading a month-long project with a team of four"]),
  ("Aug 2021 &ndash; Jan 2022", "Lead Student Coordinator", "Women Empowerment Cell, Government City College, Hyderabad", [
