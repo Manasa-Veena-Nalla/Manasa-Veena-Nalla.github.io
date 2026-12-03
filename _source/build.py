@@ -13,7 +13,7 @@ SITE_URL = "https://manasa-veena-nalla.github.io"
 GOATCOUNTER_CODE = "manasaveena"  # e.g. "manasa" -> https://manasa.goatcounter.com
 
 NAME = "Manasa Veena Nalla"
-TITLE = "Business & Data Analyst | Supply Chain & ERP"
+TITLE = "Business & BI Analyst | Supply Chain & ERP"
 EMAIL = "manasaveenanalla25@gmail.com"
 LINKEDIN = "https://www.linkedin.com/in/manasaveenanalla"
 TAGLINE = "I help teams make better business decisions by turning their data into clear, practical insights."
