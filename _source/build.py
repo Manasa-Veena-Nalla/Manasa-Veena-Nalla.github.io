@@ -189,11 +189,11 @@ EXPERIENCE = [
    "Managed procurement and inventory for 38+ apparel brands by organizing stock by brand, size, category and season.",
    "Maintained steady supply from 17+ vendors and suppliers by negotiating orders, pricing and payment terms.",
    "Kept orders and cash flow on track by managing order processing, accounts receivable and payable, and warehouse stock movement."]),
- ("Trainee", "Marigold Hotels by Greenpark", "India", "Dec 2019 &ndash; Mar 2020", [
-   "Built a working understanding of hotel guest operations and people processes by training across front office, learning and development, and HR."]),
- ("Freelance Sales and Personality Development Facilitator", "EdTech company", "India", "2017 &ndash; 2019", [
+ ("Human Resources Trainee", "Marigold Hotels by Greenpark", "Hyderabad, India", "Dec 2019 &ndash; Mar 2020", [
+   "Built a working understanding of people processes and guest operations by training in HR, with exposure to front office and learning and development."]),
+ ("Personality Development Assistant", "Corevision Edupreneurs Pvt. Ltd.", "India", "Dec 2017 &ndash; Sep 2019", [
    "Engaged audiences averaging 80+ students per session by leading personality development sessions.",
-   "Promoted an edtech company's learning products to students by working as a sales affiliate."]),
+   "Guided students in choosing educational programs that fit their academic and career goals, presenting options and supporting their decisions."]),
 ]
 
 def build_experience():
@@ -333,7 +333,7 @@ def build_project_pages(ps):
     return out
 
 LEADERSHIP = [
- ("Jun 2025 &ndash; Jan 2026", "Marketing &amp; PR Chair", "The Business Club, Webster University", [
+ ("Jul 2025 &ndash; Jan 2026", "Marketing &amp; PR Chair", "The Business Club, Webster University", [
   "Grew social media engagement 35% during the club's launch",
   "Drew 80+ students into club programs",
   "Planned and created promotional content for club events",
@@ -347,7 +347,7 @@ LEADERSHIP = [
   "Helped build the club from scratch with the English Department, from its name and logo to the launch campaign",
   "Organized multiple events to help students improve their English language and literature skills",
   "Represented the English Department at a national-level intercollegiate competition, leading a month-long project with a team of four"]),
- ("Nov 2021 &ndash; Apr 2022", "Lead Student Coordinator", "Women Empowerment Cell, Government City College, Hyderabad", [
+ ("Aug 2021 &ndash; Jan 2022", "Lead Student Coordinator", "Women Empowerment Cell, Government City College, Hyderabad", [
   "Organized workshops on confidence, practical skills and financial independence for women students",
   "Reached students from remote and minority backgrounds"]),
 ]
@@ -358,7 +358,7 @@ GALLERY = [
  ("g-expo.jpg|center 35%", "Smart Cities India Expo, New Delhi", "With the VMax team at our WasteWyzERP booth, showcasing the product to national and international delegates"),
  ("g-rubaroo.jpg|center 40%", "Rubaroo with Gender event", "Giving a speech on gender discrimination, along with an original poem I wrote, at an event that uses talks and art to build gender awareness"),
  ("g-talks-ties.jpg|center 30%", "Talks &amp; Ties: Biz Tech Bash, Webster University", "Hosting the full event for the Business Club"),
- ("g-personality.jpg", "Personality development sessions", "Leading a session for students, averaging 80+ per session"),
+ ("g-personality.jpg", "Personality development sessions, Corevision", "Leading a session for students, averaging 80+ per session"),
  ("g-qa.jpg", "Literature review presentation, Webster University", "Presenting our group&rsquo;s literature review on data privacy for employees in private corporations, and leading the Q&amp;A"),
  ("g-workshop.jpg|center 12%", "Public speaking session, VMax e-Solutions", "Leading a session on improving public speaking skills"),
 ]
