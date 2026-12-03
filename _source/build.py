@@ -161,7 +161,7 @@ def build_about():
 <section style="padding-bottom:72px"><div class="wrap about-grid">
   <div class="reveal">
     <p class="pull">I work where business and data meet: understanding how a team really operates, then using data to help it decide better.</p>
-    <p class="indent">I started out working for a wholesale apparel distributor while completing my undergraduate degree. I managed inventory and procurement for 38+ brands, coordinated with 17+ vendors, and handled orders, receivables and payables. Most of it ran on ledgers and manual records, which taught me how much better decisions get when the right numbers are in front of you.</p>
+    <p class="indent">I started out working for a wholesale apparel distributor. I managed inventory and procurement for 38+ brands, coordinated with 17+ vendors, and handled orders, receivables and payables. Most of it ran on ledgers and manual records, which taught me how much better decisions get when the right numbers are in front of you.</p>
     <p class="indent">At VMax e-Solutions, I worked as a Business Analyst on a Waste Management ERP rolled out to 140+ urban local bodies. I gathered requirements, led UAT, and presented project updates to executives and clients. That work led me to an MS in Business Analytics at Webster University in St. Louis. Today I build the dashboards and analysis I used to wish I had.</p>
     <h2 style="font-size:1.4rem;margin-top:36px">Education</h2>
     <div class="edu"><div class="edu-item"><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><div class="edu-main"><b>MS, Business Analytics</b><span>Webster University, St. Louis, MO</span><small>Jan 2025 &ndash; May 2026</small></div><span class="gpa">GPA 3.67</span></div><div class="edu-item"><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><div class="edu-main"><b>Bachelor of Business Administration</b><span>Government City College (Osmania University), Hyderabad, India</span><small>Aug 2020 &ndash; May 2023</small></div><span class="gpa">GPA 3.56</span></div></div>
@@ -181,13 +181,16 @@ EXPERIENCE = [
    "Delivered business and functional requirements and wireframes for a Waste Management ERP rolled out to 140+ urban local bodies, and for a Faecal Sludge &amp; Septage Management (FSSM) services platform, by translating stakeholder needs into clear specifications.",
    "Cut rework by 30% by standardizing 10+ BRDs/FRDs, user stories and acceptance criteria, and running end-user workshops.",
    "Reduced post-UAT change requests by leading UAT, writing test cases, and logging defects with clear reproduction steps ahead of go-live.",
-   "Kept C-suite executives and clients aligned on project progress by tracking milestones and presenting project updates.",
+   "Wrote user manuals and trained end users on the FSSM platform.",
+   "Contributed to a 25% improvement in ERP delivery efficiency as part of the project team.",
+   "Kept C-suite executives and clients aligned by tracking milestones and delivering 15+ presentations, proposals and product demos.",
    "Delivered a state-wide FSSM conference for 180+ attendees, including IAS officers and municipal commissioners from 140 urban local bodies, by moderating the event and managing its end-to-end logistics.",
    "Showcased WasteWyzERP to national and international delegates at Smart Cities India Expo, New Delhi (Jan 2024), by representing VMax at the product booth."]),
- ("Supply Chain &amp; Operations Coordinator", "Sri Laxmi Narsimha Wholesale Distributors", "Nizamabad, India", "Oct 2019 &ndash; Jul 2023 &middot; alongside my undergraduate degree", [
+ ("Supply Chain &amp; Operations Coordinator", "Sri Laxmi Narsimha Wholesale Distributors", "Nizamabad, India", "Oct 2019 &ndash; Jul 2023", [
    "Cut stockouts by 25% on best-selling lines by setting reorder quantities from past sales and seasonal demand.",
    "Managed procurement and inventory for 38+ apparel brands by organizing stock by brand, size, category and season.",
    "Maintained steady supply from 17+ vendors and suppliers by negotiating orders, pricing and payment terms.",
+   "Served 68+ wholesale clients with a 75% customer retention rate.",
    "Kept orders and cash flow on track by managing order processing, accounts receivable and payable, and warehouse stock movement."]),
  ("Human Resources Trainee", "Marigold Hotels by Greenpark", "Hyderabad, India", "Dec 2019 &ndash; Mar 2020", [
    "Built a working understanding of people processes and guest operations by training in HR, with exposure to front office and learning and development."]),
@@ -334,7 +337,6 @@ def build_project_pages(ps):
 
 LEADERSHIP = [
  ("Jul 2025 &ndash; Jan 2026", "Marketing &amp; PR Chair", "The Business Club, Webster University", [
-  "Grew social media engagement 35% during the club's launch",
   "Drew 80+ students into club programs",
   "Planned and created promotional content for club events",
   "Hosted the club's events, including networking events for 38+ participants",
