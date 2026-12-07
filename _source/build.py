@@ -13,7 +13,7 @@ SITE_URL = "https://manasa-veena-nalla.github.io"
 GOATCOUNTER_CODE = "manasaveena"  # e.g. "manasa" -> https://manasa.goatcounter.com
 
 NAME = "Manasa Veena Nalla"
-TITLE = "Business & BI Analyst | Supply Chain & ERP"
+TITLE = "Data & Business Analyst | Supply Chain & ERP"
 EMAIL = "manasaveenanalla25@gmail.com"
 LINKEDIN = "https://www.linkedin.com/in/manasaveenanalla"
 TAGLINE = "I help teams make better business decisions by turning their data into clear, practical insights."
@@ -99,9 +99,9 @@ def project_card(p, pre=""):
 </a>"""
 
 SKILLS = [
- ("Data & Analytics", ["Power BI", "SQL", "Excel (XLOOKUP, Pivot Tables, charts)", "Power Query", "DAX", "KPI reporting", "Statistical analysis"]),
- ("Business Analysis", ["Requirements gathering", "BRD/FRD", "User stories", "UAT", "Gap analysis", "Root-cause analysis", "Process mapping"]),
- ("Supply Chain & ERP", ["Procurement", "Inventory management", "Vendor coordination", "Order fulfillment", "SAP S/4HANA (MM, SD)", "SAP BW/4HANA"]),
+ ("Data & Analytics", ["Power BI", "SQL", "Excel (XLOOKUP, Pivot Tables, charts)", "Power Query", "DAX", "Data visualization", "KPI reporting", "Statistical analysis"]),
+ ("Business Analysis", ["Requirements gathering", "BRD/FRD", "User stories", "UAT", "Gap analysis", "Root cause analysis", "Process mapping", "Stakeholder management"]),
+ ("Supply Chain & ERP", ["Procurement", "Inventory management", "Inventory control", "Demand planning", "Vendor coordination", "Order fulfillment", "SAP S/4HANA (MM, SD)", "SAP BW/4HANA"]),
  ("Tools", ["JIRA", "Azure DevOps", "Figma", "MS Visio", "SharePoint", "Agile/Scrum", "Claude"]),
 ]
 
@@ -112,7 +112,7 @@ def skills_html():
 def cta():
     return f"""<section class="section"><div class="wrap"><div class="cta reveal">
   <h2>Let's Explore What's Possible</h2>
-  <p>I'm looking for roles where data meets the business: <strong>Business Data Analyst</strong>, <strong>BI Analyst</strong>, <strong>Operations Analyst</strong> and <strong>Analytics Consultant</strong>. If that's what you're hiring for, I'd love to talk.</p>
+  <p>I'm looking for roles where data meets the business: <strong>Data &amp; BI Analyst</strong>, <strong>Supply Chain &amp; Operations Analyst</strong> and <strong>Business Analyst</strong>. If that's what you're hiring for, I'd love to talk.</p>
   <div class="btn-row"><a class="btn primary" href="mailto:{EMAIL}">Email me</a><a class="btn ghost" href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a></div>
 </div></div></section>"""
 
@@ -184,10 +184,10 @@ EXPERIENCE = [
    "Wrote user manuals and trained end users on the FSSM platform.",
    "Contributed to a 25% improvement in ERP delivery efficiency as part of the project team.",
    "Kept C-suite executives and clients aligned by tracking milestones and delivering 15+ presentations, proposals and product demos.",
-   "Delivered a state-wide FSSM conference for 180+ attendees, including IAS officers and municipal commissioners from 140 urban local bodies, by moderating the event and managing its end-to-end logistics.",
+   "Delivered a statewide FSSM conference for 180+ attendees, including IAS officers and municipal commissioners from 140 urban local bodies, by moderating the event and managing its end-to-end logistics.",
    "Showcased WasteWyzERP to national and international delegates at Smart Cities India Expo, New Delhi (Jan 2024), by representing VMax at the product booth."]),
  ("Supply Chain &amp; Operations Coordinator", "Sri Laxmi Narsimha Wholesale Distributors", "Nizamabad, India", "Oct 2019 &ndash; Jul 2023", [
-   "Cut stockouts by 25% on best-selling lines by setting reorder quantities from past sales and seasonal demand.",
+   "Reduced stockouts on best-selling lines by setting reorder quantities from past sales and seasonal demand.",
    "Managed procurement and inventory for 38+ apparel brands by organizing stock by brand, size, category and season.",
    "Maintained steady supply from 17+ vendors and suppliers by negotiating orders, pricing and payment terms.",
    "Served 68+ wholesale clients with a 75% customer retention rate.",
@@ -386,7 +386,7 @@ def build_leadership():
 def build_contact():
     body = f"""<section class="page-head"><div class="wrap">
   <div class="eyebrow">Contact</div><h1>Let's talk</h1>
-  <p class="lead">I'm open to roles where data meets the business: <strong>Business Data Analyst</strong>, <strong>BI Analyst</strong>, <strong>Operations Analyst</strong> and <strong>Analytics Consultant</strong>.</p>
+  <p class="lead">I'm open to roles where data meets the business: <strong>Data &amp; BI Analyst</strong>, <strong>Supply Chain &amp; Operations Analyst</strong> and <strong>Business Analyst</strong>.</p>
 </div></section>
 <section style="padding-bottom:96px"><div class="wrap contact-box">
   <a class="contact-row" href="mailto:{EMAIL}"><span class="icon">{ICONS['mail']}</span><span><small>Email</small>{EMAIL}</span></a>
